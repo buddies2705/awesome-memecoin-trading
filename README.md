@@ -600,6 +600,7 @@ Connect AI agents (Claude, Cursor, ChatGPT, Codex) directly to memecoin data and
 | **DexScreener Trending MCP** | Real-time trending tokens | 🟢 Live | [GitHub](https://github.com/kukapay/dexscreener-trending-mcp) |
 | **Crypto Indicators MCP** | 50+ TA indicators for memecoins | 🟢 Live | [GitHub](https://github.com/kukapay/crypto-indicators-mcp) |
 | **Birdeye MCP** | Real-time Solana on-chain data | 🟢 Live | [Birdeye Docs](https://birdeye.so) |
+| 🆕 **Loopholetape Pump.fun Tools MCP** | Free remote MCP with no login: decode pump.fun / PumpSwap errors, check a wallet's latest active day, read what a coin's buyers paid in priority fees and tips, and see whether an error is failing many wallets right now | 🟢 Live | [loopholetape.com/mcp](https://loopholetape.com/mcp) |
 
 ---
 
