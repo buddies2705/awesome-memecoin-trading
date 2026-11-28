@@ -313,6 +313,7 @@ Discover top-performing wallets ranked by realized PnL, win rate, and ROI.
 | **Coinhall** | Multichain | Cross-chain wallet PnL | 🟢 Live | [coinhall.org](https://coinhall.org) |
 | **Pulsar PnL** | Multichain | Solana wallet performance | 🟢 Live | [pulsar.fi](https://pulsar.fi) |
 | **DexScreener PnL** | Multichain | Wallet PnL on token pages | 🟢 Live | [dexscreener.com](https://dexscreener.com) |
+| 🆕 **Loopholetape Wallet Report** | Solana | Shows where a pump.fun / PumpSwap bot wallet's SOL went, reconciled to the lamport: network fees, failed buys, trading fees and account deposits. Latest active day free, up to 14 days for 1 USDC | 🟢 Live | [loopholetape.com/wallet-report](https://loopholetape.com/wallet-report) |
 
 ---
 
@@ -599,6 +600,7 @@ Connect AI agents (Claude, Cursor, ChatGPT, Codex) directly to memecoin data and
 | **DexScreener Trending MCP** | Real-time trending tokens | 🟢 Live | [GitHub](https://github.com/kukapay/dexscreener-trending-mcp) |
 | **Crypto Indicators MCP** | 50+ TA indicators for memecoins | 🟢 Live | [GitHub](https://github.com/kukapay/crypto-indicators-mcp) |
 | **Birdeye MCP** | Real-time Solana on-chain data | 🟢 Live | [Birdeye Docs](https://birdeye.so) |
+| 🆕 **Loopholetape Pump.fun Tools MCP** | Free remote MCP with no login: decode pump.fun / PumpSwap errors, check a wallet's latest active day, read what a coin's buyers paid in priority fees and tips, and see whether an error is failing many wallets right now | 🟢 Live | [loopholetape.com/mcp](https://loopholetape.com/mcp) |
 
 ---
 
@@ -627,6 +629,7 @@ For builders making memecoin tools, dashboards, bots, dashboards, or analytics.
 | **GeckoTerminal API** | Multichain | Free CoinGecko DEX API | 🟢 Live | [geckoterminal.com/api](https://www.geckoterminal.com/api) |
 | **Solana Web3.js** | Solana | Solana SDK | 🟢 Live | [solana.com](https://solana.com) |
 | **Anchor Framework** | Solana | Solana smart-contract framework | 🟢 Live | [anchor-lang.com](https://www.anchor-lang.com) |
+| 🆕 **Loopholetape Replay** | Solana | Backtest of a bot's own past pump.fun buys on the bonding curve and PumpSwap with delay, fees and failed orders. Free try from a wallet address, full run 1 USDC over x402 | 🟢 Live | [replay.loopholetape.com](https://replay.loopholetape.com) |
 
 ---
 
