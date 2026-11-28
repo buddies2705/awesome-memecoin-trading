@@ -313,6 +313,7 @@ Discover top-performing wallets ranked by realized PnL, win rate, and ROI.
 | **Coinhall** | Multichain | Cross-chain wallet PnL | 🟢 Live | [coinhall.org](https://coinhall.org) |
 | **Pulsar PnL** | Multichain | Solana wallet performance | 🟢 Live | [pulsar.fi](https://pulsar.fi) |
 | **DexScreener PnL** | Multichain | Wallet PnL on token pages | 🟢 Live | [dexscreener.com](https://dexscreener.com) |
+| 🆕 **Loopholetape Wallet Report** | Solana | Shows where a pump.fun / PumpSwap bot wallet's SOL went, reconciled to the lamport: network fees, failed buys, trading fees and account deposits. Latest active day free, up to 14 days for 1 USDC | 🟢 Live | [loopholetape.com/wallet-report](https://loopholetape.com/wallet-report) |
 
 ---
 
@@ -627,6 +628,7 @@ For builders making memecoin tools, dashboards, bots, dashboards, or analytics.
 | **GeckoTerminal API** | Multichain | Free CoinGecko DEX API | 🟢 Live | [geckoterminal.com/api](https://www.geckoterminal.com/api) |
 | **Solana Web3.js** | Solana | Solana SDK | 🟢 Live | [solana.com](https://solana.com) |
 | **Anchor Framework** | Solana | Solana smart-contract framework | 🟢 Live | [anchor-lang.com](https://www.anchor-lang.com) |
+| 🆕 **Loopholetape Replay** | Solana | Backtest of a bot's own past pump.fun buys on the bonding curve and PumpSwap with delay, fees and failed orders. Free try from a wallet address, full run 1 USDC over x402 | 🟢 Live | [replay.loopholetape.com](https://replay.loopholetape.com) |
 
 ---
 
