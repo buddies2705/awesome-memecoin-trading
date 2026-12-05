@@ -285,6 +285,7 @@ Find and follow profitable wallets, KOLs, insiders, and whales across chains. Re
 | 🎟️ **Padre Vision** | Solana | Padre's wallet ranking | 🟢 Live | [trade.padre.gg](https://trade.padre.gg/rk/ccc) |
 | **Trojan Analyzer** | Solana | Wallet ranking + performance tracking | 🟢 Live | [trojan.com/@coincodecap](https://trojan.com/@coincodecap) |
 | **MadeOnSol** | Solana | KOL tracker, deployer hunter, API for KOL trades | 🟢 Live | [madeonsol.com](https://madeonsol.com) |
+| **CabalSpy** | Solana, BNB, Base, ETH, Robinhood | Real-time KOL, smart money & whale tracker with cluster buy signals, Telegram bot + widget | 🟢 Live | [cabalspy.xyz](https://cabalspy.xyz) |
 | **ChainEdge** | Multichain | Wallet alerts | 🟢 Live | [chainedge.io](https://chainedge.io) |
 | **Wallet Whale Watcher** | Solana | Whale tx alerts | 🟢 Live | [whalewatchers.io](https://whalewatchers.io) |
 | **SolanaTracker** | Solana | Wallet tracker + data API | 🟢 Live | [solanatracker.io](https://www.solanatracker.io) |
@@ -305,6 +306,7 @@ Discover top-performing wallets ranked by realized PnL, win rate, and ROI.
 | **Axiom Vision** | Solana | Global ranking with advanced filtering | 🟢 Live | [axiom.trade/@ny2025](https://axiom.trade/@ny2025) |
 | **GMGN Top Wallets** | Multichain | Top trader leaderboard with copy | 🟢 Live | [gmgn.ai/r/tokugawa](https://gmgn.ai/r/tokugawa) |
 | **MadeOnSol KOL PnL** | Solana | Equity curves, drawdown, profit factor via API | 🟢 Live | [madeonsol.com](https://madeonsol.com) |
+| **CabalSpy Leaderboard** | Solana + EVM | KOL & smart money leaderboard by win rate, realized PnL and volume | 🟢 Live | [cabalspy.xyz](https://cabalspy.xyz) |
 | 🎟️ **Padre Vision** | Solana | Padre's PnL ranking | 🟢 Live | [trade.padre.gg](https://trade.padre.gg/rk/ccc) |
 | **Trojan Analyzer** | Solana | Wallet ranking + filtering | 🟢 Live | [trojan.com/@coincodecap](https://trojan.com/@coincodecap) |
 | **Birdeye Wallet PnL** | Solana | Built-in wallet PnL on token pages | 🟢 Live | [birdeye.so](https://birdeye.so) |
@@ -372,6 +374,7 @@ Detect coordinated buys (bundles), sandwich attacks, and insider snipes — crit
 
 | Tool | Chains | Specialty | Status | Website |
 | --- | --- | --- | --- | --- |
+| **CabalSpy** | Solana | Jito bundle detection + insider/KOL wallet labels | 🟢 Live | [cabalspy.xyz](https://cabalspy.xyz) |
 | ⚡ **Trench Bot Bundle Scanner** | Solana | Slot-level bundle detection (sub-0.4s) | 🟢 Live | [trench.bot](https://trench.bot) |
 | 🎟️ **Padre Bundle Detection** | Solana | Bundle/insider signals in Trenches | 🟢 Live | [trade.padre.gg](https://trade.padre.gg/rk/ccc) |
 | **GMGN Insider Mode** | Multichain | Insider trading pattern flags | 🟢 Live | [gmgn.ai/r/tokugawa](https://gmgn.ai/r/tokugawa) |
@@ -582,6 +585,7 @@ Connect AI agents (Claude, Cursor, ChatGPT, Codex) directly to memecoin data and
 
 | MCP | Purpose | Status | Link |
 | --- | --- | --- | --- |
+| **CabalSpy MCP** | KOL, smart money & whale wallet trades, signals and holders for AI agents | 🟢 Live | [docs.cabalspy.xyz](https://docs.cabalspy.xyz) |
 | ⭐ **Bitquery MCP** | Pump.fun / LetsBonk / Four.meme / SunPump trades, OHLC, market cap in plain English | 🟢 Live | [mcp.bitquery.io](https://mcp.bitquery.io/) |
 | **Jupiter MCP** | Solana token swaps via Jupiter Ultra API | 🟢 Live | [GitHub](https://github.com/kukapay/jupiter-mcp) |
 | **PumpFun Wallets MCP** | Analyse Pump.fun + PumpSwap wallets | 🟢 Live | [GitHub](https://github.com/kukapay/pumpfun-wallets-mcp) |
@@ -621,6 +625,7 @@ For builders making memecoin tools, dashboards, bots, dashboards, or analytics.
 | **The Graph** | Multichain | Decentralised indexing | 🟢 Live | [thegraph.com](https://thegraph.com) |
 | **Solana Tracker API** | Solana | Memecoin data API | 🟢 Live | [solanatracker.io](https://www.solanatracker.io) |
 | **MadeOnSol API** | Solana | KOL trades + signals API | 🟢 Live | [madeonsol.com/developer](https://madeonsol.com/developer) |
+| **CabalSpy KOL API** | Solana, BNB, Base, ETH, Robinhood | KOL / smart money REST API + WebSocket streams | 🟢 Live | [docs.cabalspy.xyz](https://docs.cabalspy.xyz) |
 | **Birdeye API** | Solana + Multi | Pricing + trade API | 🟢 Live | [docs.birdeye.so](https://docs.birdeye.so) |
 | **Defined.fi API** | Multichain | Real-time pair data API | 🟢 Live | [defined.fi/api](https://www.defined.fi/api) |
 | **DexScreener API** | Multichain | Free public API | 🟢 Live | [docs.dexscreener.com](https://docs.dexscreener.com) |
