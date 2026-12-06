@@ -447,6 +447,7 @@ AI-powered memecoin discovery, sentiment analysis, automated trading, and on-cha
 | **Wayfinder (Parallel)** | Multichain | AI agent runtime | 🟢 Live | [wayfinder.ai](https://wayfinder.ai) |
 | **Fetch.ai** | Multichain | AI agent infrastructure | 🟢 Live | [fetch.ai](https://fetch.ai) |
 | **AIXBT** | Multichain | AI alpha agent (token) | 🟢 Live | [aixbt.tech](https://aixbt.tech) |
+| **AutoCat** | Solana | Free AI analytics desk (24+ tools: whale/bundle X-Ray, sniper & dev-exit tracking, strategy backtester) | 🟢 Live | [autocatsol.com](https://autocatsol.com) |
 
 ---
 
