@@ -143,6 +143,7 @@ The platforms where new memecoins are minted every minute. Bonding-curve launchp
 | **Wow.xyz** | Base | Bonding-curve launchpad | — | — | 🟢 Live | [wow.xyz](https://wow.xyz) |
 | **Virtuals Protocol** | Base, Solana | AI-agent token launches | — | — | 🟢 Live | [virtuals.io](https://virtuals.io) |
 | **DePin** (memecoin-flavored) | Multichain | Real-world incentive launchpads | — | — | 🟢 Live | (search depin protocols) |
+| 🆕 **Sendoff** | Solana | Meteora DBC → DAMM v2 (liquidity locked) | 85 SOL | — | 🟢 Live | [tokensafety.dedyn.io/vault](https://tokensafety.dedyn.io/vault/) |
 
 ---
 
@@ -404,6 +405,8 @@ Run every token through these before you buy.
 | **CertiK SkyNet** | Multichain | Token & project safety scores | 🟢 Live | [skynet.certik.com](https://skynet.certik.com) |
 | **HoneyShield** | EVM | Honeypot scanner | 🟢 Live | [honeyshield.io](https://honeyshield.io) |
 | **Slither** | EVM | Open-source contract analyser | 🟢 Live | [Slither](https://github.com/crytic/slither) |
+| **Token Safety API** | Solana | Pay-per-call mint/freeze, holders, curve state, 0-100 score (x402 USDC; best-effort snapshot, not a honeypot/LP-lock check) | 🟢 Live | [tokensafety.dedyn.io](https://tokensafety.dedyn.io) |
+| **Solana Rug Checker Bot** | Solana | Free Telegram rug check (@SolanaRugCheckerBot): mint/freeze, holders, curve, SAFE/CAUTION/DANGER | 🟢 Live | [t.me/SolanaRugCheckerBot](https://t.me/SolanaRugCheckerBot) |
 
 ---
 
@@ -512,6 +515,7 @@ The best mobile experiences for trading memecoins on the go.
 | **Vector** | iOS / Android | Solana | Social-style memecoin app | 🟢 Live | [vector.fun](https://vector.fun) |
 | **Moonshot Mobile** | iOS / Android | Solana | Built-in fiat onramp | 🟢 Live | [moonshot.com](https://moonshot.com) |
 | **Tank** | iOS / Android | Multi-chain | Wallet + memecoin trading | 🟢 Live | [tank.bot](https://tank.bot) |
+| 🆕 **Vault** | Android | Solana | One-tap buy/sell (~0.1s via Jito), charts, P&L, trending with safety scores, built-in Sendoff launchpad | 🟢 Live | [tokensafety.dedyn.io/vault](https://tokensafety.dedyn.io/vault/) |
 
 ---
 
@@ -599,6 +603,7 @@ Connect AI agents (Claude, Cursor, ChatGPT, Codex) directly to memecoin data and
 | **DexScreener Trending MCP** | Real-time trending tokens | 🟢 Live | [GitHub](https://github.com/kukapay/dexscreener-trending-mcp) |
 | **Crypto Indicators MCP** | 50+ TA indicators for memecoins | 🟢 Live | [GitHub](https://github.com/kukapay/crypto-indicators-mcp) |
 | **Birdeye MCP** | Real-time Solana on-chain data | 🟢 Live | [Birdeye Docs](https://birdeye.so) |
+| **Token Safety MCP** | Hosted Solana token-safety + Pump.fun launch feed via x402 (USDC on Solana or Base) | 🟢 Live | [tokensafety.dedyn.io/mcp](https://tokensafety.dedyn.io/mcp) |
 
 ---
 
