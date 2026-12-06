@@ -406,6 +406,7 @@ Run every token through these before you buy.
 | **HoneyShield** | EVM | Honeypot scanner | 🟢 Live | [honeyshield.io](https://honeyshield.io) |
 | **Slither** | EVM | Open-source contract analyser | 🟢 Live | [Slither](https://github.com/crytic/slither) |
 | **Token Safety API** | Solana | Pay-per-call mint/freeze, holders, curve state, 0-100 score (x402 USDC; best-effort snapshot, not a honeypot/LP-lock check) | 🟢 Live | [tokensafety.dedyn.io](https://tokensafety.dedyn.io) |
+| **Solana Rug Checker Bot** | Solana | Free Telegram rug check (@SolanaRugCheckerBot): mint/freeze, holders, curve, SAFE/CAUTION/DANGER | 🟢 Live | [t.me/SolanaRugCheckerBot](https://t.me/SolanaRugCheckerBot) |
 
 ---
 
