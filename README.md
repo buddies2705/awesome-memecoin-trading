@@ -313,6 +313,7 @@ Discover top-performing wallets ranked by realized PnL, win rate, and ROI.
 | **Coinhall** | Multichain | Cross-chain wallet PnL | 🟢 Live | [coinhall.org](https://coinhall.org) |
 | **Pulsar PnL** | Multichain | Solana wallet performance | 🟢 Live | [pulsar.fi](https://pulsar.fi) |
 | **DexScreener PnL** | Multichain | Wallet PnL on token pages | 🟢 Live | [dexscreener.com](https://dexscreener.com) |
+| **Hood Hunt** | Solana | Wallet screener: ranks wallets, KOLs and devs by a copy test after fees (entry 15-20% above the wallet), no trading | 🟢 Live | [hoodhunt.lol](https://hoodhunt.lol) |
 
 ---
 
