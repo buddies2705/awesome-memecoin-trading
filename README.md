@@ -620,6 +620,7 @@ For builders making memecoin tools, dashboards, bots, dashboards, or analytics.
 | **Goldsky** | Multichain | Real-time indexing + subgraphs | 🟢 Live | [goldsky.com](https://goldsky.com) |
 | **The Graph** | Multichain | Decentralised indexing | 🟢 Live | [thegraph.com](https://thegraph.com) |
 | **Solana Tracker API** | Solana | Memecoin data API | 🟢 Live | [solanatracker.io](https://www.solanatracker.io) |
+| **Memecoin API** | Solana, Base, BNB, ETH, Tron, Sui, TON, + 73 more | Launches, bonding curve, holders, safety score, wallet PnL, WebSocket | 🟢 Live | [memecoinapi.com](https://memecoinapi.com) |
 | **MadeOnSol API** | Solana | KOL trades + signals API | 🟢 Live | [madeonsol.com/developer](https://madeonsol.com/developer) |
 | **Birdeye API** | Solana + Multi | Pricing + trade API | 🟢 Live | [docs.birdeye.so](https://docs.birdeye.so) |
 | **Defined.fi API** | Multichain | Real-time pair data API | 🟢 Live | [defined.fi/api](https://www.defined.fi/api) |
