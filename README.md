@@ -627,6 +627,8 @@ For builders making memecoin tools, dashboards, bots, dashboards, or analytics.
 | **GeckoTerminal API** | Multichain | Free CoinGecko DEX API | 🟢 Live | [geckoterminal.com/api](https://www.geckoterminal.com/api) |
 | **Solana Web3.js** | Solana | Solana SDK | 🟢 Live | [solana.com](https://solana.com) |
 | **Anchor Framework** | Solana | Solana smart-contract framework | 🟢 Live | [anchor-lang.com](https://www.anchor-lang.com) |
+| **Holosol SuperRPC** | Solana + 13 EVM chains | Zero-signup x402 v2 and /x402/claim RPC/WSS/gRPC (100x+ limits, MCP) | 🟢 Live | [holosol.xyz](https://holosol.xyz) |
+| **FTL** | Solana | 37-DEX real-time LP firehose and atomic lp-zap v4 composer | 🟢 Live | [ftl.holosol.xyz](https://ftl.holosol.xyz) |
 
 ---
 
