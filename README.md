@@ -378,6 +378,7 @@ Detect coordinated buys (bundles), sandwich attacks, and insider snipes — crit
 | **Photon Bundle Check** | Solana | Inline bundle detection on token pages | 🟢 Live | [photon-sol.tinyastro.io](https://photon-sol.tinyastro.io/@coinmonks) |
 | **Trenchy** | Solana | Telegram-based snipe / bundle scan | 🟢 Live | [solanabox.tools/tools/trenchy](https://solanabox.tools/tools/trenchy) |
 | **PumpScope Whale Tracker** | Solana | Whale + bundle alerts | 🟢 Live | [pumpscope.polsia.app](http://pumpscope.polsia.app/) |
+| 🆕 **NoviCheck** | Solana, BSC | Pump.fun + Flap launch alarms: first-block bundles, linked wallet clusters, volume bots, dev sells | 🟢 Live | [novicheck.com](https://novicheck.com) |
 | **Sandwich.dev** | EVM | EVM sandwich attack detection | 🟢 Live | [sandwich.dev](https://sandwich.dev) |
 | **MEV Inspect** | EVM | Open-source MEV/sandwich indexer | 🟢 Live | [mev-inspect](https://github.com/flashbots/mev-inspect-py) |
 | **Eigenphi** | Multichain | MEV analytics + sandwich tracking | 🟢 Live | [eigenphi.io](https://eigenphi.io) |
@@ -593,6 +594,7 @@ Connect AI agents (Claude, Cursor, ChatGPT, Codex) directly to memecoin data and
 | **Memecoin Observatory** | Memecoin radar, social signals, whale tracking | 🟢 Live | [GitHub](https://github.com/tony-42069/solana-mcp) |
 | **Solana Agent Kit MCP** | 40+ Solana actions for AI agents | 🟢 Live | [GitHub](https://github.com/sendaifun/solana-agent-kit/tree/main/examples/agent-kit-mcp-server) |
 | **Rug Check MCP** | Detect rug-pull risk in Solana memecoins | 🟢 Live | [GitHub](https://github.com/kukapay/rug-check-mcp) |
+| 🆕 **NoviCheck MCP** | Rug alarms, real vs fake volume and Solana wallet labels for Pump.fun + Flap tokens | 🟢 Live | [novicheck.com/api](https://novicheck.com/api) |
 | **Honeypot Detector MCP** | Detect honeypot tokens on ETH / BSC / Base | 🟢 Live | [GitHub](https://github.com/kukapay/honeypot-detector-mcp) |
 | **Whale Tracker MCP** | Track cryptocurrency whale transactions | 🟢 Live | [GitHub](https://github.com/kukapay/whale-tracker-mcp) |
 | **Crypto Sentiment MCP** | Santiment-powered sentiment | 🟢 Live | [GitHub](https://github.com/kukapay/crypto-sentiment-mcp) |
