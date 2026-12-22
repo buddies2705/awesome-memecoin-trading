@@ -393,6 +393,7 @@ Run every token through these before you buy.
 | --- | --- | --- | --- | --- |
 | ⚡ **RugCheck** | Solana | The standard Solana rug check | 🟢 Live | [rugcheck.xyz](https://rugcheck.xyz) |
 | **Solsniffer** | Solana | Risk score + flags | 🟢 Live | [solsniffer.com](https://solsniffer.com) |
+| **LASIIMOV Rug Check** | Solana, Base, BSC, ETH | 0-100 rug score, fake pool check, free API + Telegram bot | 🟢 Live | [lasiimov.com/check](https://lasiimov.com/check) |
 | **GoPlus Token Security** | Multichain | Honeypot + contract risk API | 🟢 Live | [gopluslabs.io](https://gopluslabs.io) |
 | **Honeypot.is** | EVM | Honeypot detection (free) | 🟢 Live | [honeypot.is](https://honeypot.is) |
 | **TokenSniffer** | EVM | Contract audit summary | 🟢 Live | [tokensniffer.com](https://tokensniffer.com) |
