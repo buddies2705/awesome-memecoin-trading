@@ -313,6 +313,7 @@ Discover top-performing wallets ranked by realized PnL, win rate, and ROI.
 | **Coinhall** | Multichain | Cross-chain wallet PnL | 🟢 Live | [coinhall.org](https://coinhall.org) |
 | **Pulsar PnL** | Multichain | Solana wallet performance | 🟢 Live | [pulsar.fi](https://pulsar.fi) |
 | **DexScreener PnL** | Multichain | Wallet PnL on token pages | 🟢 Live | [dexscreener.com](https://dexscreener.com) |
+| **PNL** | Solana, Hyperliquid | Named traders ranked by PnL over 24h, 7d and 30d, with their live trades | 🟢 Live | [pnl.meme](https://pnl.meme/traders) |
 
 ---
 
@@ -599,6 +600,7 @@ Connect AI agents (Claude, Cursor, ChatGPT, Codex) directly to memecoin data and
 | **DexScreener Trending MCP** | Real-time trending tokens | 🟢 Live | [GitHub](https://github.com/kukapay/dexscreener-trending-mcp) |
 | **Crypto Indicators MCP** | 50+ TA indicators for memecoins | 🟢 Live | [GitHub](https://github.com/kukapay/crypto-indicators-mcp) |
 | **Birdeye MCP** | Real-time Solana on-chain data | 🟢 Live | [Birdeye Docs](https://birdeye.so) |
+| **PNL trader kit** | Hosted MCP: who the traders behind a token are, wallet trades, launches per launchpad, calls. Reads need no key; swaps come back unsigned for your own wallet | 🟢 Live | [GitHub](https://github.com/0motionguy/pnl-trader-kit) |
 
 ---
 
