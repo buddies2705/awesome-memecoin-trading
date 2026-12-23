@@ -600,7 +600,7 @@ Connect AI agents (Claude, Cursor, ChatGPT, Codex) directly to memecoin data and
 | **DexScreener Trending MCP** | Real-time trending tokens | 🟢 Live | [GitHub](https://github.com/kukapay/dexscreener-trending-mcp) |
 | **Crypto Indicators MCP** | 50+ TA indicators for memecoins | 🟢 Live | [GitHub](https://github.com/kukapay/crypto-indicators-mcp) |
 | **Birdeye MCP** | Real-time Solana on-chain data | 🟢 Live | [Birdeye Docs](https://birdeye.so) |
-| **PNL trader kit** | Hosted read-only MCP: who the traders behind a token are, wallet trades, launches per launchpad, calls | 🟢 Live | [GitHub](https://github.com/0motionguy/pnl-trader-kit) |
+| **PNL trader kit** | Hosted MCP: who the traders behind a token are, wallet trades, launches per launchpad, calls. Reads need no key; swaps come back unsigned for your own wallet | 🟢 Live | [GitHub](https://github.com/0motionguy/pnl-trader-kit) |
 
 ---
 
