@@ -788,6 +788,7 @@ CT (Crypto Twitter) is where memecoin alpha actually breaks. Below is a starter 
 
 - [Phantom — Believe.app Explainer](https://phantom.com/learn/crypto-101/believe-app-solana)
 - [Phantom — Crypto 101](https://phantom.com/learn)
+- [PactVerity Pool Ruler](https://pactverity.com/tools/pool-ruler#comparison) — Compare fee-inclusive estimates with four recorded Raydium quotes on Solana. Constant-product pools only; no wallet required.
 
 ### Safety / rug avoidance
 
