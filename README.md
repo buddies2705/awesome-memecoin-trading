@@ -400,6 +400,8 @@ Run every token through these before you buy.
 | **Quick Intel** | Multichain | Contract audits + alerts | 🟢 Live | [quickintel.io](https://app.quickintel.io) |
 | **Quill AI** | Multichain | AI-powered contract audits | 🟢 Live | [quillai.network](https://quillai.network) |
 | **Bubblemaps** | Multichain | Insider cluster detection | 🟢 Live | [bubblemaps.io](https://bubblemaps.io) |
+| **Solana Rug Checker** | Solana | Open-source CLI: 0–100 risk score, authorities, Token-2022 traps, holders, batch + MCP | 🟢 Live | [GitHub](https://github.com/blixtrade/solana-rug-checker) |
+| **Multichain Rug Checker** | 15+ chains | Open-source CLI: ETH, BNB, Base, Arb, Solana, Sui, TON + auto-chain detection + MCP | 🟢 Live | [GitHub](https://github.com/blixtrade/multichain-rug-checker) |
 | **PumpFun Token Sniffer** | Solana | Pump.fun phishing detection (Bitquery PoC) | 🟢 Live | [Bitquery docs](https://docs.bitquery.io/docs/blockchain/Solana/Pumpfun/Pump-Fun-API/) |
 | **CertiK SkyNet** | Multichain | Token & project safety scores | 🟢 Live | [skynet.certik.com](https://skynet.certik.com) |
 | **HoneyShield** | EVM | Honeypot scanner | 🟢 Live | [honeyshield.io](https://honeyshield.io) |
@@ -599,6 +601,8 @@ Connect AI agents (Claude, Cursor, ChatGPT, Codex) directly to memecoin data and
 | **DexScreener Trending MCP** | Real-time trending tokens | 🟢 Live | [GitHub](https://github.com/kukapay/dexscreener-trending-mcp) |
 | **Crypto Indicators MCP** | 50+ TA indicators for memecoins | 🟢 Live | [GitHub](https://github.com/kukapay/crypto-indicators-mcp) |
 | **Birdeye MCP** | Real-time Solana on-chain data | 🟢 Live | [Birdeye Docs](https://birdeye.so) |
+| **Memecoin MCP Server** | 88-endpoint memecoin API: prices, holders, metadata, risk scores, launches | 🟢 Live | [GitHub](https://github.com/blixtrade/memecoin-mcp-server) |
+| **Pump.fun MCP** | Real-time pump.fun launches, graduation tracking, bonding curve data | 🟢 Live | [GitHub](https://github.com/blixtrade/pump-fun-mcp) |
 
 ---
 
@@ -627,6 +631,7 @@ For builders making memecoin tools, dashboards, bots, dashboards, or analytics.
 | **GeckoTerminal API** | Multichain | Free CoinGecko DEX API | 🟢 Live | [geckoterminal.com/api](https://www.geckoterminal.com/api) |
 | **Solana Web3.js** | Solana | Solana SDK | 🟢 Live | [solana.com](https://solana.com) |
 | **Anchor Framework** | Solana | Solana smart-contract framework | 🟢 Live | [anchor-lang.com](https://www.anchor-lang.com) |
+| **Memecoin API** | Solana + Multichain | 88 REST endpoints: prices, holders, metadata, risk, launches, Token-2022 | 🟢 Live | [memecoinapi.com](https://memecoinapi.com) |
 
 ---
 
