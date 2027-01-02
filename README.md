@@ -510,6 +510,7 @@ The best mobile experiences for trading memecoins on the go.
 | **Defined Mobile** | iOS / Android | Multichain | Defined.fi mobile | 🟢 Live | [defined.fi](https://www.defined.fi) |
 | **Bullpen Mobile** | iOS / Android | Sol + Hyperliquid | Bullpen app | 🟢 Live | [bullpen.fi/@agile-yak](https://bullpen.fi/@agile-yak) |
 | **Vector** | iOS / Android | Solana | Social-style memecoin app | 🟢 Live | [vector.fun](https://vector.fun) |
+| 🎟️ **fomo** | iOS / Android / Web | Sol, Base, BSC, ETH, Monad + more | Social feed of real trades, follow traders, leaderboard, no seed phrase | 🟢 Live | [fomo.family/r/solidsnake](https://fomo.family/r/solidsnake) |
 | **Moonshot Mobile** | iOS / Android | Solana | Built-in fiat onramp | 🟢 Live | [moonshot.com](https://moonshot.com) |
 | **Tank** | iOS / Android | Multi-chain | Wallet + memecoin trading | 🟢 Live | [tank.bot](https://tank.bot) |
 
